@@ -1,6 +1,6 @@
 Task 3 : Basic SQL 
 Tool : PostgreSQL (PgAdmin4) 
-Superstore Datsabse and 15 SQL Queries
+Superstore Datbase and 15 SQL Queries
 <img width="1442" height="583" alt="Query-1" src="https://github.com/user-attachments/assets/0a8dede1-3517-4ac6-83bd-4b928d98ee39" />
 <img width="728" height="825" alt="Query-2" src="https://github.com/user-attachments/assets/8bafe4a2-50fe-43cf-a5b0-1f95188eacf6" />
 <img width="657" height="426" alt="Query-3" src="https://github.com/user-attachments/assets/9cb028ad-29a7-4871-afe0-81fc8a9297c0" />
